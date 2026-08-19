@@ -21,6 +21,33 @@ The project is particularly relevant to **Network Mobility (NEMO), MANET/FANET a
 
 ERFBAP was developed in the context of research on resource provisioning and QoS maintenance for network mobility. The repository also includes UAV/swarm-network simulation material that demonstrates the applicability of QoS-aware networking concepts to dynamic aerial systems.
 
+## 📚 Publication
+
+### Conference Paper
+
+**Title:** *ERFBAP: An Extended Race Free Bandwidth Allocation Protocol for QoS Routing in NEMO*
+
+**Authors:** Shahul Hameed; Dr. A. Rengarajan
+
+**Year:** 2020
+
+**Semantic Scholar Corpus ID:** 250583454
+
+**Reference:** https://api.semanticscholar.org/CorpusID:250583454
+
+#### BibTeX
+
+```bibtex
+@inproceedings{Hameed2020ERFBAPAE,
+  title={ERFBAP: An Extended Race Free Bandwidth Allocation Protocol for QoS Routing in NEMO},
+  author={Shahul Hameed and Dr. A.Rengarajan},
+  year={2020},
+  url={https://api.semanticscholar.org/CorpusID:250583454}
+}
+```
+
+This publication establishes the scholarly context for the ERFBAP protocol represented by the implementation and simulation artifacts in this repository.
+
 ## Architecture / Workflow
 
 ```text
@@ -148,6 +175,7 @@ Before execution, configure the simulator environment and network parameters app
 3. **Comparison with LCLB** under simulated network conditions.
 4. **UAV/FANET relevance** through dynamic aerial-network scenarios.
 5. **Simulation and dataset artifacts** supporting quantitative evaluation.
+6. **Published research foundation** for ERFBAP-based QoS routing in NEMO.
 
 ## Future Research
 
