@@ -205,8 +205,10 @@ Potential application areas include:
 The SDG mapping represents potential application relevance rather than a claim of direct SDG impact measurement.
 
 ## Author
-
 **Dr. Shahul Hameed C**  
+AI & Autonomous System Software Lead, **EducationSha Tech Solutions**, Chennai, India  
+Ph.D. in Computer Science & Engineering
+  
 AI Researcher & Engineer | UAV Intelligence | Computer Vision | Edge AI | Intelligent Networking
 
 GitHub: https://github.com/educationsha
